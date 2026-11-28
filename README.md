@@ -83,3 +83,11 @@ To develop a robust, automated Oracle database system using PL/SQL that manages 
 ## Phase III - Database (PDB) Creation
 *   *SQL Scripts:* [database/setup/](database/setup/)
 *   *Screenshots:* [screenshots/](screenshots/)
+
+*   ## Phase IV - Tables, Data Loading, and Validation
+*   *DDL Scripts:* [database/ddl/](database/ddl/)
+*   *DML Scripts:* [database/dml/](database/dml/)
+*   *Test Scripts:* [database/tests/](database/tests/)
+*   *Updated ERD:* [docs/design/erd.png](docs/design/erd.png)
+*   *Data Dictionary:* [docs/design/data_dictionary.md](docs/design/data_dictionary.md)
+*   *Screenshots:* [screenshots/](screenshots/)
