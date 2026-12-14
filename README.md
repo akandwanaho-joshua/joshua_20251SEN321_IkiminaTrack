@@ -101,3 +101,12 @@ To develop a robust, automated Oracle database system using PL/SQL that manages 
 *   *Triggers:* [plsql/triggers/](plsql/triggers/)
 *   *Analytics (Window Functions):* [plsql/analytics/](plsql/analytics/)
 *   *Test Scripts:* [tests/](tests/)
+
+
+
+## Phase VI - Advanced Programming and Auditing
+*   *Triggers and Functions:* [plsql/triggers/](plsql/triggers/)
+*   *Audit Log Queries:* [queries/audit_log_queries.sql](queries/audit_log_queries.sql)
+*   *TKPROF Outputs:* [trace/](trace/)
+*   *Phase VI Report:* [docs/phase6_report.pdf](docs/phase6_report.pdf)
+*   *Security Screenshots:* [screenshots/](screenshots/)
