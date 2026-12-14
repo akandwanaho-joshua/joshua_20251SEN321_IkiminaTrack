@@ -91,3 +91,13 @@ To develop a robust, automated Oracle database system using PL/SQL that manages 
 *   *Updated ERD:* [docs/design/erd.png](docs/design/erd.png)
 *   *Data Dictionary:* [docs/design/data_dictionary.md](docs/design/data_dictionary.md)
 *   *Screenshots:* [screenshots/](screenshots/)
+
+
+## Phase V - PL/SQL Development
+*   *PL/SQL README:* [plsql/README.md](plsql/README.md)
+*   *Procedures:* [plsql/procedures/](plsql/procedures/)
+*   *Functions:* [plsql/functions/](plsql/functions/)
+*   *Packages:* [plsql/packages/](plsql/packages/)
+*   *Triggers:* [plsql/triggers/](plsql/triggers/)
+*   *Analytics (Window Functions):* [plsql/analytics/](plsql/analytics/)
+*   *Test Scripts:* [tests/](tests/)
