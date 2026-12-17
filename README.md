@@ -22,11 +22,11 @@ To develop a robust, automated Oracle database system using PL/SQL that manages 
 - *Source:* Kaggle Public Microfinance/Loan Dataset (Anonymized Lending Club data) adapted for the Rwandan Ikimina context.
 - *Size:* ~2,000+ records of members, loans, and repayment histories.
 - *Licence:* Open Database License (ODbL) / Educational Use.
-
 ## 4. Innovation
-*Option:* Analytics Dashboard / User Interface
-*Tool:* Python (Streamlit) & Oracle Database
-*Description:* I will build a simple web interface using Streamlit that connects directly to the Oracle Database. The group treasurer can use it to register members, log monthly contributions, and view a real-time dashboard showing the group's total liquidity and a list of members with overdue loans. Business rules will remain strictly enforced by PL/SQL on the database side.
+*Option:* Analytics Dashboard
+*Tool:* Microsoft Power BI Desktop & Oracle Database
+*Description:* I will built a live, interactive dashboard using Microsoft Power BI that connects directly to the Oracle PDB. The group treasurer can view real-time KPIs (Total Loans, Total Savings), loan status breakdowns (pie/donut charts), top savers (bar chart), and savings trends (line chart), with interactive slicers for filtering. Business rules remain strictly enforced by PL/SQL triggers and procedures on the database side; Power BI only visualizes the data.
+*Folder:* [innovation/](innovation/)
 
 ## 5. Planned Tables
 - Members: Stores member details (ID, Name, Join_Date, Status).
