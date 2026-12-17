@@ -110,3 +110,54 @@ To develop a robust, automated Oracle database system using PL/SQL that manages 
 *   *TKPROF Outputs:* [trace/](trace/)
 *   *Phase VI Report:* [docs/phase6_report.pdf](docs/phase6_report.pdf)
 *   *Security Screenshots:* [screenshots/](screenshots/)
+
+
+
+## Phase VII - Documentation, Innovation and Final Presentation
+
+### Identity & Project Overview
+*Project Title:* IkiminaTrack: Digital Savings Group Ledger and Micro-Loan System  
+*Student:* Akandwanaho Joshua (20251SEN321)  
+*Group:* Group I  
+*PDB Name:* g1_20251sen321_joshua_ikimina_db  
+*Course:* INSY 8311 & Database Development with PL/SQL  
+*Instructor:* Eric Maniraguha  
+
+### Innovation
+*   *Tool:* Microsoft Power BI Desktop  
+*   *Description:* A live, interactive dashboard connected directly to the Oracle PDB.  
+*   *Folder:* [innovation/](innovation/)  
+*   *Dashboard Screenshot:* [screenshots/23_powerbi_dashboard.png](screenshots/23_powerbi_dashboard.png)  
+*   *How it connects:* The dashboard uses the joshua_admin user to connect to the PDB via //localhost:1521/g1_20251sen321_joshua_ikimina_db. All business rules remain in PL/SQL; the dashboard only visualizes the data.
+
+### Data Pipeline
+*   *Diagram:* [docs/pipeline/data_pipeline.png](docs/pipeline/data_pipeline.png)  
+*   *Pipeline Summary:* Kaggle CSV (1,000 rows) → Quality Check & 3NF Design → Oracle PDB → Cleaning & Loading → PL/SQL Business Logic → Triggers, Security & Audit → Power BI Dashboard → Final KPIs and Reports.
+
+### Challenges Faced
+*   Extracting a clean 1,000-row sample from a 2.2 million-row Kaggle dataset.
+*   Handling Oracle SYS schema ownership when creating triggers (resolved by copying tables to joshua_admin).
+*   Fixing OneDrive file locks when generating TKPROF output.
+*   Ensuring denied audit records persist after RAISE_APPLICATION_ERROR (resolved with PRAGMA AUTONOMOUS_TRANSACTION).
+
+### Future Work
+*   Integrate Mobile Money (MoMo) APIs for automated contributions and repayments.
+*   Add automated DBMS_SCHEDULER jobs for nightly audit reports.
+*   Expand the Power BI dashboard with predictive default-risk analytics.
+
+### Final Presentation
+*   *Slides:* [docs/presentation/GrpI_20251SEN321_Joshua_Ikimina_presentation.pptx](docs/presentation/GrpI_20251SEN321_Joshua_Ikimina_presentation.pptx)
+
+### Security Summary
+*   *Rule Enforcement:* trg_block_weekday_loans denies INSERT/UPDATE/DELETE on weekdays and holidays with a clear error message.
+*   *Auditing:* Every attempt (ALLOWED or DENIED) is recorded in AUDIT_LOG with user, date, table, operation, and result.
+*   *Access Control:* Only joshua_admin has DML privileges on the tables.
+*   *SQL Injection:* Tested and prevented using bind variables in PL/SQL.
+*   *Innovation Security:* Power BI reads data only; it cannot bypass the PL/SQL triggers.
+
+### References (APA)
+*   FinScope Rwanda. (2020). Financial Inclusion in Rwanda.
+*   Lending Club. (2023). Loan Data. Kaggle.
+*   National Bank of Rwanda. (2022). Annual Financial Stability Report.
+*   Oracle Corporation. (2023). Database PL/SQL Language Reference.
+*   Mwangi, P., & Karanja, J. (2019). The role of digital systems in informal savings groups. Journal of African Finance, 12(3), 45-60.
