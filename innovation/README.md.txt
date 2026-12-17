@@ -1,6 +1,6 @@
 # IkiminaTrack Innovation - Power BI Dashboard
 
-*Tool Used:* Microsoft Power BI Desktop
+*Tool Used: * Microsoft Power BI Desktop  
 *Database Connection:* Oracle PDB (g1_20251sen321_joshua_ikimina_db)
 
 ## What it does
